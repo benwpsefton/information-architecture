@@ -148,3 +148,7 @@ ul {
 .text-success {
   color: rgb(240, 240, 240) !important;
 }
+
+#current {
+  text-decoration: underline;
+}
